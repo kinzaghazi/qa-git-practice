@@ -1,0 +1,1 @@
+This file is to test sign up process for the application.
